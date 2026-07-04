@@ -1,0 +1,206 @@
+# Know Your Customer (KYC) Policy
+
+**Document ID:** POL-COMP-KYC-003
+**Version:** 2.1
+**Owner:** Chief Compliance Officer (CCO)
+**Department:** Compliance – Financial Crime Prevention Unit (FCPU)
+**Effective Date:** 01 October 2024
+**Review Date:** 30 September 2026
+**Classification:** Internal – Restricted
+**Supersedes:** POL-COMP-KYC-002, Version 2.0
+
+---
+
+## 1. Purpose
+
+This Policy incorporates enhancements to the Bank's KYC framework in response to the RBI Master Direction on KYC (amendments dated 04 January 2024), the RBI circular on Digital KYC / Video-based Customer Identification Process (V-CIP), and observations from the FY 2023-24 Statutory Inspection. It strengthens PEP handling, mandates digital audit trails, and tightens the approval matrix. Risk-based KYC refresh frequency remains unchanged from Version 2.0.
+
+## 2. Scope
+
+Applies bank-wide across all channels, all customer segments, and all product lines. Explicitly extends to Video-KYC on-boarding, Aadhaar-based e-KYC (offline XML and OTP-based), and third-party sourcing arrangements.
+
+## 3. Definitions
+
+| Term | Definition |
+|---|---|
+| **V-CIP** | Video-based Customer Identification Process — real-time consent-based video interaction for CDD, as per RBI framework. |
+| **Digital KYC** | KYC captured using Bank's mobile application through live photograph, geo-tag, and OVD imaging. |
+| **e-KYC (Aadhaar)** | Paperless KYC using UIDAI e-KYC XML or OTP-based flow. |
+| **PEP** | As defined in POL-COMP-KYC-002, expanded to include Domestic PEPs (senior officials of Union / State Governments and PSU heads). |
+| **Audit Trail** | Immutable, time-stamped record of every KYC action captured in the KYC Workflow System (KWS). |
+| **CRR 2.0** | Enhanced Customer Risk Rating model with 14 risk factors and dynamic re-scoring. |
+
+## 4. Policy Statements
+
+4.1 The Bank shall offer Digital KYC and V-CIP as the preferred channels for individual on-boarding, subject to eligibility rules in Section 6.
+
+4.2 Every KYC activity — capture, review, approval, deviation, restriction, closure — shall generate an audit event in the KWS with maker, checker, approver, timestamp, and IP/device fingerprint.
+
+4.3 PEP screening shall be performed at on-boarding, at every KYC refresh, and on a **daily delta basis** for the entire customer base against updated PEP lists.
+
+4.4 Domestic PEPs shall be subject to the same controls as Foreign PEPs.
+
+4.5 **KYC refresh frequency remains unchanged:**
+
+| Risk Category | Frequency |
+|---|---|
+| Low Risk | Every **36 months** |
+| Medium Risk | Every **24 months** |
+| High Risk | Every **24 months** |
+
+4.6 All High Risk / PEP on-boarding requires dual approval — Principal Officer **and** CCO delegate.
+
+4.7 Any suspected tampering, forgery, or synthetic identity shall be reported to FCPU within 24 hours.
+
+## 5. Digital KYC & V-CIP Framework
+
+### 5.1 Eligibility
+
+- Resident individuals aged 18–70 years
+- Products limited to Savings, Salary, FD, Personal Loan up to ₹10 lakh, Credit Card up to ₹5 lakh
+- Not permitted for PEPs, non-residents, minors, or High Risk customers
+
+### 5.2 V-CIP Controls
+
+- Call handled by trained, certified V-CIP Officer from a secure Bank premise.
+- Live location capture; customer location must be within India.
+- OVD imaging with liveness detection and OCR extraction.
+- Random questions to verify authenticity.
+- Full session recording retained for 10 years.
+- Concurrent review by FCPU on a sample basis of minimum 10% of daily V-CIP volume.
+
+### 5.3 Digital KYC via Mobile App
+
+- Aadhaar e-KYC (OTP) permitted subject to UIDAI limits and customer consent.
+- Non-Aadhaar path: OVD photo + selfie + geo-tag + PAN.
+- Straight-through processing only for Low Risk profiles; all others queued for FCPU review.
+
+## 6. Strengthened PEP Handling
+
+6.1 PEP database refreshed daily from Dow Jones and internal watchlist.
+
+6.2 On-boarding of any PEP requires:
+
+- Source of Funds and Source of Wealth documentation
+- Site visit or V-CIP with senior FCPU officer
+- Approval from Principal Officer **and** designated CCO delegate
+- Enhanced Ongoing Monitoring (EOM) tag applied for the life of the relationship
+
+6.3 De-classification of a PEP is permitted only after 12 months from cessation of the public function and requires CCO approval.
+
+6.4 Family members and close associates continue to be treated as PEPs.
+
+## 7. Customer Risk Rating (CRR 2.0)
+
+Risk factors include: occupation, geography, product, channel, transaction profile, PEP status, sanctions proximity, negative media, tax residency, source of funds, digital footprint anomalies, beneficial ownership complexity, cross-border exposure, and prior STR history. Risk categories (Low / Medium / High) and their KYC refresh frequencies are retained from Version 2.0.
+
+## 8. Periodic KYC Refresh
+
+- Refresh cycle unchanged: 36 / 24 / 24 months for Low / Medium / High.
+- 120-day advance notice generated by KWS.
+- Digital refresh permitted for Low and Medium Risk customers; High Risk customers require branch visit or V-CIP with FCPU officer.
+- Non-compliance beyond 60 days results in **partial debit freeze**; beyond 180 days results in **full account freeze** subject to RCO approval.
+
+## 9. Audit Tracking
+
+- Every KYC event is logged in KWS with:
+  - Event ID, timestamp (UTC), user ID, role, action, before/after state
+  - IP address, device fingerprint, geolocation
+  - Attached documents with hash values
+- Logs are write-once, retained for **10 years**, and available to Internal Audit, Statutory Auditor, and Regulators on demand.
+- Monthly reconciliation between CBS, KWS, and CKYCR by Central Compliance Operations.
+
+## 10. Process Sections
+
+### 10.1 Digital / V-CIP On-boarding
+
+1. Customer initiates journey on app / website.
+2. Consent, Aadhaar/OVD capture, live photograph, PAN validation.
+3. CRR 2.0 runs in real-time; PEP and sanctions screening executed.
+4. Low Risk → auto-approved; Medium Risk → FCPU review; High Risk → not permitted digitally.
+5. Account activation notification with welcome kit dispatched.
+6. KWS captures full audit trail.
+
+### 10.2 Periodic Refresh
+
+- 120 days prior — reminder in Net Banking, Mobile App, SMS, and Email.
+- 60 days prior — outbound call by Contact Centre.
+- On refresh — CRR 2.0 re-runs; category may change.
+
+## 11. Exception Handling
+
+- No exceptions permitted for PEP on-boarding or refresh.
+- Deviations for High Risk require CCO approval (in writing, in KWS).
+- Deviations for Medium Risk require Principal Officer approval.
+- All exceptions reviewed monthly at the Compliance Sub-Committee.
+
+**Example (Edge Case):** A retired IAS officer approached the Bank for a Savings Account through the mobile app. The customer met Low Risk parameters by occupation (pensioner), however the daily PEP delta screening flagged him as a Domestic PEP under CRR 2.0. The auto-approval was blocked, the case was routed to FCPU, EDD documentation obtained, and account activated post dual approval (Principal Officer + CCO delegate). Refresh cycle set at 24 months with EOM tag.
+
+## 12. Risk Classification Matrix
+
+Same 14-factor scoring as CRR 2.0. Aggregate thresholds:
+
+| Score | Category |
+|---|---|
+| ≤ 20 | Low |
+| 21 – 40 | Medium |
+| ≥ 41 | High (mandatory EDD) |
+
+## 13. Escalation Matrix
+
+| Trigger | L1 | L2 | L3 | L4 |
+|---|---|---|---|---|
+| Sanctions match | FCPU Analyst | FCPU Manager | Principal Officer | CCO |
+| PEP identification | FCPU Analyst | FCPU Manager | Principal Officer | CCO |
+| V-CIP integrity breach | V-CIP Supervisor | Head V-CIP | Principal Officer | CCO |
+| Audit trail tampering | IT Security | CISO | CCO | MD & CEO |
+| STR filing | FCPU Manager | Principal Officer | CCO | Audit Committee |
+
+## 14. Approval Workflow (Stricter Matrix)
+
+| Activity | Maker | Checker | Approver | Concurrence |
+|---|---|---|---|---|
+| Low Risk – Digital | System | FCPU Analyst (10% sample) | Auto | — |
+| Low Risk – Branch | Ops Officer | Ops Manager | Branch Manager | — |
+| Medium Risk | Ops Manager | Branch Manager | RCO | FCPU Manager |
+| High Risk (non-PEP) | RCO | FCPU Manager | Principal Officer | CCO delegate |
+| PEP – any category | FCPU Manager | Principal Officer | CCO delegate | CCO |
+| KYC deviation (High) | FCPU Manager | Principal Officer | CCO | — |
+| Account exit on AML | RCO | Principal Officer | CCO | MD & CEO (if HNI) |
+
+## 15. Training
+
+- Digital KYC & V-CIP certification mandatory for all V-CIP Officers before deployment; refreshed every 6 months.
+- Annual PEP handling workshop for FCPU staff.
+- Executive briefing to Board Audit Committee semi-annually.
+
+## 16. Record Keeping
+
+- KYC records: 5 years post relationship end (regulatory minimum).
+- V-CIP video recordings: 10 years.
+- Audit trail logs: 10 years, immutable.
+
+## 17. References
+
+- RBI Master Direction – KYC (amendments up to 04 January 2024)
+- RBI Circular on V-CIP dated 09 January 2020 and subsequent updates
+- UIDAI e-KYC Guidelines
+- Internal Digital Banking Policy (POL-DBK-001)
+- Internal AML Policy (POL-COMP-AML-003)
+- KYC Policy v2.0 (POL-COMP-KYC-002) — superseded
+
+---
+
+```json
+{
+  "document_id": "POL-COMP-KYC-003",
+  "document_name": "Know Your Customer (KYC) Policy",
+  "document_type": "Policy",
+  "version": "2.1",
+  "effective_date": "2024-10-01",
+  "department": "Compliance",
+  "classification": "Internal",
+  "supersedes": "POL-COMP-KYC-002 v2.0",
+  "keywords": ["KYC", "Digital KYC", "V-CIP", "PEP", "Domestic PEP", "Audit Trail", "CRR 2.0", "EDD", "24 months refresh", "36 months refresh", "Strengthened approval"]
+}
+```

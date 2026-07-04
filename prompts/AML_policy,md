@@ -1,0 +1,40 @@
+NOW GENERATE A COMPLETE AML DOCUMENT SET
+
+Generate:
+
+1. AML Policy v1.0
+2. AML Policy v1.5
+3. AML Investigation SOP v2.0
+4. Circular CIR-AML-2026-002
+
+AML Policy v1.0:
+- Basic AML controls
+- Fixed thresholds for suspicious transactions
+
+AML Policy v1.5:
+- Introduce:
+  - Risk scoring
+  - Machine monitoring
+  - Escalation layers
+
+AML SOP:
+- Alert generation
+- Investigation workflow
+- Closure process
+
+Circular:
+- Modify transaction threshold
+- Update escalation trigger levels
+
+Include:
+
+- Risk tables
+- Decision matrix
+- Investigation scenarios
+
+CRITICAL:
+
+- Circular overrides AML Policy v1.5
+- Policies and SOP must cross-reference
+
+Output: markdown + metadata JSON

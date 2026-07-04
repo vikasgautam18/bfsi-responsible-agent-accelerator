@@ -1,0 +1,36 @@
+NOW GENERATE A SAVINGS ACCOUNT DOCUMENT SET
+
+Generate:
+
+1. Savings Account Policy v2.0
+2. Savings Account Policy v3.0
+3. Account Closure SOP
+
+Policy v2.0:
+- Basic account features
+- Nominee handling
+- Joint accounts
+
+Policy v3.0:
+- Add:
+  - Minor account rules
+  - Dormant accounts
+  - Enhanced compliance checks
+
+Account Closure SOP:
+- Steps to close account
+- KYC validation before closure
+- Exception handling
+
+Include:
+
+- Process workflows
+- Approval hierarchy
+- Example cases
+
+CRITICAL:
+
+- Policy v3.0 must extend v2.0
+- SOP must refer to policy rules
+
+Output: markdown + metadata JSON
